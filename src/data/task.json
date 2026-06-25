@@ -1,0 +1,87 @@
+[
+    {
+        "id": 1,
+        "title": "Redesign the landing page",
+        "description": "Update the hero section, navigation bar, and footer to match the new brand guidelines. Make sure it is fully responsive on mobile and tablet.",
+        "assigned_to": "Sarah Chen",
+        "priority": "high",
+        "status": "in-progress",
+        "category": "Design",
+        "created_at": "2026-06-01",
+        "due_date": "2026-06-28",
+        "estimated_hours": 12,
+        "tags": [
+            "ui",
+            "responsive",
+            "branding"
+        ]
+    },
+    {
+        "id": 2,
+        "title": "Fix authentication bug on login page",
+        "description": "Users are being logged out randomly after 10 minutes even when remember me is checked. Investigate the JWT token expiry logic and session handling.",
+        "assigned_to": "Marcus Johnson",
+        "priority": "urgent",
+        "status": "todo",
+        "category": "Bug Fix",
+        "created_at": "2026-06-10",
+        "due_date": "2026-06-27",
+        "estimated_hours": 5,
+        "tags": [
+            "auth",
+            "jwt",
+            "bug"
+        ]
+    },
+    {
+        "id": 3,
+        "title": "Write unit tests for payment module",
+        "description": "Cover all edge cases for the Stripe payment integration including failed transactions, refunds, and webhook handling. Aim for 90% code coverage.",
+        "assigned_to": "Priya Patel",
+        "priority": "medium",
+        "status": "todo",
+        "category": "Testing",
+        "created_at": "2026-06-08",
+        "due_date": "2026-07-05",
+        "estimated_hours": 18,
+        "tags": [
+            "testing",
+            "stripe",
+            "payments"
+        ]
+    },
+    {
+        "id": 4,
+        "title": "Set up CI/CD pipeline with GitHub Actions",
+        "description": "Configure automated testing and deployment workflows for the staging and production environments. Include linting, test runs, and auto-deploy on merge to main.",
+        "assigned_to": "David Kim",
+        "priority": "medium",
+        "status": "completed",
+        "category": "DevOps",
+        "created_at": "2026-05-20",
+        "due_date": "2026-06-15",
+        "estimated_hours": 10,
+        "tags": [
+            "ci-cd",
+            "github-actions",
+            "devops"
+        ]
+    },
+    {
+        "id": 5,
+        "title": "Migrate database from MySQL to PostgreSQL",
+        "description": "Plan and execute the full migration of the production database. Write migration scripts, test data integrity, and update all ORM models and connection configs.",
+        "assigned_to": "Emily Rodriguez",
+        "priority": "high",
+        "status": "in-progress",
+        "category": "Backend",
+        "created_at": "2026-06-05",
+        "due_date": "2026-07-10",
+        "estimated_hours": 30,
+        "tags": [
+            "database",
+            "migration",
+            "postgresql"
+        ]
+    }
+]
